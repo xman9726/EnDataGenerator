@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MyApp\\EnDataGenerator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{12CE79F7-75E3-498D-9B09-1091CBB2BF28}|EnDataGenerator.csproj|d:\\myapp\\endatagenerator\\endatagenerator.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{12CE79F7-75E3-498D-9B09-1091CBB2BF28}|EnDataGenerator.csproj|solutionrelative:endatagenerator.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12CE79F7-75E3-498D-9B09-1091CBB2BF28}|EnDataGenerator.csproj|d:\\myapp\\endatagenerator\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{12CE79F7-75E3-498D-9B09-1091CBB2BF28}|EnDataGenerator.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12CE79F7-75E3-498D-9B09-1091CBB2BF28}|EnDataGenerator.csproj|d:\\myapp\\endatagenerator\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12CE79F7-75E3-498D-9B09-1091CBB2BF28}|EnDataGenerator.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnDataGenerator.csproj",
+              "DocumentMoniker": "D:\\MyApp\\EnDataGenerator\\EnDataGenerator.csproj",
+              "RelativeDocumentMoniker": "EnDataGenerator.csproj",
+              "ToolTip": "D:\\MyApp\\EnDataGenerator\\EnDataGenerator.csproj",
+              "RelativeToolTip": "EnDataGenerator.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-24T07:06:06.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\MyApp\\EnDataGenerator\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "D:\\MyApp\\EnDataGenerator\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-24T04:14:48.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\MyApp\\EnDataGenerator\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "D:\\MyApp\\EnDataGenerator\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAkwD8AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T04:14:48.203Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
